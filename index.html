@@ -113,15 +113,18 @@
     </div>
   </div>
   <script>
-    const faq = document.querySelectorAll(".faq");
+    const faqs = document.querySelectorAll(".faq");
 
-    faq.forEach(faq => {
-      const icon = faq.querySelector(".icon");
-      const answer = faq.querySelector(".answer");
-
+    faqs.forEach(faq => {
       faq.addEventListener("click", () => {
-        icon.classList.toggle("active");
-        answer.classList.toggle("active");
+        faqs.forEach(item => {
+          if (item !== faq) {
+            item.querySelector(".icon").classList.remove("active");
+            item.querySelector(".answer").classList.remove("active");
+          }
+        });
+        faq.querySelector(".icon").classList.toggle("active");
+        faq.querySelector(".answer").classList.toggle("active");
       });
     });
   </script>
