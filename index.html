@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ's</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #e7a5b6;
+      font-family: sans-serif;
+      line-height: 1.6rem;
+      padding: 40px;
+    }
+
+    h2 {
+      text-align: center;
+      font-weight: 600;
+      margin-bottom: 2rem;
+    }
+
+    .container {
+      width: 50%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      margin: auto;
+    }
+
+    .faq {
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border-radius: 0.25rem;
+      background-color: #fff;
+      box-shadow: 1px 1px 5px rgba(250, 247, 250, 0.5);
+      cursor: pointer;
+    }
+
+    .question {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.8rem;
+    }
+
+    .icon {
+      margin-right: 0.5rem;
+    }
+
+    .icon.active {
+      transform: rotate(-180deg);
+    }
+
+    .answer {
+      color: #666;
+      max-height: 0;
+      overflow: hidden;
+    }
+
+    .answer.active {
+      max-height: fit-content;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Fully Functional FAQ Section</h2>
+  <div class="container">
+    <div class="faq">
+      <div class="question">
+        <h3>Do You Accept All Major Credit Cards?</h3>
+        <i class="icon active fa-solid fa-caret-down"></i>
+      </div>
+      <div class="answer active">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero dolor at aliquam nemo corporis. Lorem ipsum
+          dolor sit, amet consectetur adipisicing elit. Dolor asperiores tempore reiciendis sequi alias culpa similique.
+          Qui voluptatibus animi suscipit. Ipsum, itaque a expedita officiis sed quis facilis! Officiis, incidunt.</p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="question">
+        <h3>Do You Support Local Farmers?</h3>
+        <i class="icon fa-solid fa-caret-down"></i>
+      </div>
+      <div class="answer">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero dolor at aliquam nemo corporis. Lorem ipsum
+          dolor, sit amet consectetur adipisicing elit. Iure pariatur exercitationem autem quis esse quas distinctio
+          aperiam dicta! Harum laborum ut totam possimus nulla ad esse excepturi voluptates perspiciatis veniam
+          voluptatem at nostrum, nesciunt autem commodi deserunt in quisquam?</p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="question">
+        <h3>Do You Use Organic Ingredients?</h3>
+        <i class="icon fa-solid fa-caret-down"></i>
+      </div>
+      <div class="answer">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero dolor at aliquam nemo corporis. Lorem ipsum
+          dolor sit amet consectetur adipisicing elit. Harum doloremque numquam deleniti dolores ad, quae incidunt
+          libero omnis ex totam ullam dolore voluptas at iusto debitis iste quis aliquam labore rem reiciendis
+          cupiditate, aliquid assumenda!</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    const faq = document.querySelectorAll(".faq");
+
+    faq.forEach(faq => {
+      const icon = faq.querySelector(".icon");
+      const answer = faq.querySelector(".answer");
+
+      faq.addEventListener("click", () => {
+        icon.classList.toggle("active");
+        answer.classList.toggle("active");
+      });
+    });
+  </script>
+</body>
+
+</html>
